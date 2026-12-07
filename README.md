@@ -209,34 +209,19 @@ agentic 模式的额外开销：
 
 ## 相关项目
 
-### 1. Code Review Pro 版
+### Code Review Pro 版
 
 功能更丰富的 AI Code Review 版本。
 
 项目介绍与使用说明：[Code Review Pro 版](doc/pro.md)
 
-快速安装命令：
+Demo地址：https://demo.mzfuture.com ](https://demo.mzfuture.com)
+
+本地安装命令：
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/sunmh207/AI-Codereview-Gitlab/refs/heads/main/scripts/pro/install.sh | bash
 ```
-
-### 2. Site Watch
-
-站点健康巡检与告警平台 —— "不让故障悄悄发生"。以检测项为核心，对站点可用性、HTTP 探活、TLS 证书有效期等进行持续监控，异常时自动告警；轻量自托管，适合运维多站点时的一体化巡检。
-
-开源地址：[site-watch](https://github.com/sunmh207/site-watch)
-
-推荐场景：当你运维多个站点，希望有一个轻量、自托管的"证书到期 + HTTP 存活 + 告警"一体化巡检方案时，Site Watch 是开箱即用的选择（Docker Compose 一键部署）。
-
-### 3. Task Flow
-
-面向小团队的任务管理与协作工具：把任务创建、推进、协作、看板和钉钉日报/周报串成一条闭环。支持任务分组、团队看板、钉钉通知与 AI 周报，开箱即可 Docker 部署。
-
-开源地址：[task-flow](https://github.com/sunmh207/task-flow)
-
-推荐场景：小团队需要把任务流转、负载看板和钉钉站会/周报串起来，又不想引入重型项目管理工具时，Task Flow 是轻量可选方案。
-
 ## 交流
 
 若本项目对您有帮助，欢迎 Star ⭐️ 或 Fork。 有任何问题或建议，欢迎提交 Issue 或 PR。
